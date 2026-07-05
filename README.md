@@ -24,7 +24,7 @@ Une petite application web pour suivre ses tâches du jour, cocher au fur et à 
 3. Coche les tâches accomplies au fil de la journée
 4. Ta progression et tes tâches sont sauvegardées automatiquement sur l'appareil
 
-Aucune installation, aucune inscription requise.
+Aucune installation, aucune inscription requise .
 
 ## Démo en ligne
 
